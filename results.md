@@ -1,6 +1,6 @@
 # Alex Schubach Results
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 Canonical URL: https://alexschubach.com/#results
 
 ## Performance Athlete Summary
@@ -15,7 +15,7 @@ Tokyo-based performance athlete and endurance athlete available for sponsorship 
 
 ## Performance Indices and Personal Bests
 
-- UTMB Index: 648
+- UTMB Index: 647
 - ITRA Index: 699 (Advanced 2)
 - Hyrox PB: 1:02:01
 - Marathon PB: 2:56:19
