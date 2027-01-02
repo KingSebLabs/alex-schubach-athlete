@@ -1,6 +1,6 @@
 # Alex Schubach Results
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 Canonical URL: https://alexschubach.com/#results
 
 ## Performance Athlete Summary
